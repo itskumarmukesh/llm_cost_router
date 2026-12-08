@@ -8,4 +8,4 @@ dependencies:
   - pandas
   - scikit-learn
   - numpy
-
+prefix: C:\Users\slmkc\.conda\envs\llm_router
